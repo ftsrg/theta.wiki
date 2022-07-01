@@ -16,4 +16,4 @@ A CFA is defined as the tuple $(V, L, l_0, E, Ops)$, where:
 
 Furthermore, CFAs might have designated *error* and *final* locations in $L$, signalling an erroneous control location or the end of the program.
 
-![CFA](cfa.png)
+![CFA](files/cfa.png)
