@@ -1,0 +1,7 @@
+1. [Home](Home)
+2. [XCFA Verification](XCFA-Based-Verification)
+    1. [The XCFA formalism](xcfa)
+    2. [The CAT formalism](cat)
+    3. [Supported input models](input)
+    4. [Analysis algorithms](algorithms)
+    5. [Interpreting results](results)
