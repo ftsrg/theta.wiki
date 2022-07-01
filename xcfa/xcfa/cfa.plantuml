@@ -1,5 +1,4 @@
-%%plantuml --jar
-@startuml
+@startuml cfa
 left to right direction
 class CFA {
     -vars: VarDecl[0..*] 
