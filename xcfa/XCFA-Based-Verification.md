@@ -4,8 +4,8 @@ This document aims to provide a *user-centric* view of the XCFA analysis workflo
 
 ## Contents
 
-1. [The XCFA formalism](xcfa)
-2. [The CAT formalism](cat)
-3. [Supported input models](input)
-4. [Analysis algorithms](algorithms)
-5. [Interpreting results](results)
+1. [The XCFA formalism](The-XCFA-Formalism)
+2. [The CAT formalism](The-CAT-Formalism)
+3. [Supported input models](Input-Models)
+4. [Analysis algorithms](Analysis-Algorithms)
+5. [Interpreting results](Interpreting-Results)
